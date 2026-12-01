@@ -5,6 +5,18 @@ Painel local, **só de leitura**, que mostra as sessões do Claude Code e do Cod
 Roda só na sua máquina e não faz conexões externas. Nunca mostra o texto das conversas, os comandos nem os
 argumentos (detalhes em [Segurança e privacidade](#segurança-e-privacidade)).
 
+![Escritório com salas de projeto, sala de testes e copa](docs/escritorio.png)
+
+| Detalhes do agente | Meu uso |
+|---|---|
+| ![Sala de um projeto com o painel de detalhes aberto](docs/detalhes.png) | ![Janela Meu uso, com tokens por dia, modelo e projeto](docs/meu-uso.png) |
+
+**Visão em lista**
+
+![Cartões das sessões na visão em lista](docs/lista.png)
+
+<sub>Capturas feitas com dados fictícios.</sub>
+
 ## Como usar
 
 Requisitos:
