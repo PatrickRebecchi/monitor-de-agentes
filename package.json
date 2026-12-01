@@ -2,6 +2,7 @@
   "name": "claude-monitoramento",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Painel local, só de leitura, das sessões do Claude Code e do Codex.",
   "type": "module",
   "engines": {

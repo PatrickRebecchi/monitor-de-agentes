@@ -1,5 +1,5 @@
 // Cena em pixel art do escritório, com câmera (arrastar, zoom, clique no agente).
-// A arte vem do Habblaud (MIT), ver vendor/habblaud/.
+// A arte vem do Habblaud (MIT), ver vendor/arte/.
 import {
   TILE, appearanceFromSeed, characterSprite, drawClock, drawFloor, drawRug, drawScreen, drawSouthWall,
   drawWallFace, drawWallTop, drawWindowView, furnitureSprites, hash32, iconSprite, poseFrameDuration, roomTheme,

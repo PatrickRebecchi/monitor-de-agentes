@@ -1,6 +1,6 @@
 // GERADO a partir de https://github.com/marmottajr/habblaud (commit faa1a012b5fbf632c66dc6801c5383e53a542406).
-// Não edite: os fontes estão em vendor/habblaud/. Licença MIT, Copyright (c) 2026 Márcio Junior
-// (texto completo em vendor/habblaud/LICENSE).
+// Não edite: os fontes estão em vendor/arte/. Licença MIT, Copyright (c) 2026 Márcio Junior
+// (texto completo em vendor/arte/LICENSE).
 
 // shared/appearance.ts
 var PART_KEYS = [
