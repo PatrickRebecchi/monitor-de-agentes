@@ -1,0 +1,18 @@
+{
+  "name": "claude-monitoramento",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Painel local, só de leitura, das sessões do Claude Code e do Codex.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs --titulos",
+    "inicio:instalar": "node scripts/inicio.mjs instalar",
+    "inicio:remover": "node scripts/inicio.mjs remover",
+    "test": "node --test",
+    "plano:instalar": "node scripts/plano.mjs instalar",
+    "plano:remover": "node scripts/plano.mjs remover"
+  }
+}

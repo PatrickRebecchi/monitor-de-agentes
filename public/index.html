@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor de agentes</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="escritorio">
+  <header>
+    <div class="marca-app">
+      <h1>Monitor de agentes</h1>
+      <p id="resumo" role="status">Carregando…</p>
+    </div>
+    <ul id="indicadores" class="so-escritorio" aria-label="Indicadores"></ul>
+    <button type="button" id="plano"></button>
+    <div class="controles">
+      <div class="grupo-botoes">
+        <button type="button" id="abrir-uso" title="Meu uso (U)">Meu uso</button>
+      </div>
+      <div class="grupo-botoes so-escritorio" role="group" aria-label="Zoom">
+        <button type="button" id="enquadrar" title="Enquadrar tudo">⛶</button>
+        <button type="button" id="afastar" title="Afastar" aria-label="Afastar">−</button>
+        <button type="button" id="aproximar" title="Aproximar" aria-label="Aproximar">+</button>
+      </div>
+      <div class="grupo-botoes" role="group" aria-label="Modo de exibição">
+        <button type="button" data-visao="escritorio" aria-pressed="true">Escritório</button>
+        <button type="button" data-visao="lista" aria-pressed="false">Lista</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <canvas id="cena" class="so-escritorio" aria-hidden="true"></canvas>
+    <aside id="lateral" class="painel so-escritorio" aria-label="Escritório">
+      <h2>Escritório</h2>
+      <input id="busca" type="search" placeholder="Buscar agente ou projeto  ( / )" aria-label="Buscar agente ou projeto" autocomplete="off">
+      <div id="grupos"></div>
+    </aside>
+    <aside id="detalhe" class="painel so-escritorio" aria-label="Detalhes do agente" hidden></aside>
+    <section id="atividade" class="painel so-escritorio" aria-label="Atividade">
+      <div class="titulo">
+        <h2>Atividade</h2>
+        <button type="button" id="recolher" aria-expanded="true" aria-label="Mostrar ou ocultar a atividade">▾</button>
+      </div>
+      <ol id="eventos"></ol>
+    </section>
+    <section id="sessoes" aria-label="Sessões"></section>
+  </main>
+  <dialog id="uso" aria-labelledby="uso-titulo">
+    <div class="titulo">
+      <div>
+        <h2 id="uso-titulo">Meu uso do Claude</h2>
+        <p id="uso-aviso" class="fraco" role="status"></p>
+      </div>
+      <button type="button" id="fechar-uso" aria-label="Fechar">✕</button>
+    </div>
+    <p class="ajuda-plano fraco">Para o percentual do plano no topo, rode <code>npm run plano:instalar</code> na pasta do monitor
+      (cria uma statusline no Claude Code) e envie uma mensagem em uma sessão aberta no terminal.</p>
+    <div id="uso-corpo"></div>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
